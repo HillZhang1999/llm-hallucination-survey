@@ -487,6 +487,9 @@ Recent work suggests that hallucinations can also be mitigated by leveraging unl
 1. **Chain-of-Action: Faithful and Multimodal Question Answering through Large Language Models**
    *Zhenyu Pan, Haozheng Luo, Manling Li, Han Liu* [[paper]](https://arxiv.org/abs/2403.17359) 2024.03
 
+1. **Mitigating Hallucinations in Large Language Models via Decoder Layer Skipping**
+   *Hanze Li, Jinhao You, Yichen Guo, Kai Tang, Shuangyang Xie, Xiande Huang* [[paper]](https://arxiv.org/abs/2606.00819) 2026.05
+
 #### Resorting to External Knowledge
 1. **RARR: Researching and Revising What Language Models Say, Using Language Models**
    *Luyu Gao, Zhuyun Dai, Panupong Pasupat, Anthony Chen, Arun Tejasvi Chaganty, Yicheng Fan, Vincent Y. Zhao, Ni Lao, Hongrae Lee, Da-Cheng Juan, Kelvin Guu* [[paper]](https://arxiv.org/abs/2210.08726) 2022.10
